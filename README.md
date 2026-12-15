@@ -18,7 +18,6 @@
   <a href="docs/FAQ.md">FAQ</a>
 </p>
 
-**[v33 is live](CHANGELOG.md).** Anyone can use the browser journal. Invitations to the separate pilot are on hold pending **[phone and recovery checks](docs/COMPATIBILITY.md)**.
 
 ## From one workout to the next
 
