@@ -6,18 +6,17 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://liftagain.app/">Open LiftAgain</a></strong> ·
-  <a href="https://liftagain.app/about#demo">Try the demo</a> ·
-  <a href="docs/USING.md">Guide</a>
+  <strong><a href="https://liftagain.app/about#demo">Try three sample sets</a></strong> ·
+  <a href="https://liftagain.app/">Open LiftAgain</a> ·
+  <a href="docs/GALLERY.md">Screenshots</a> ·
+  <a href="docs/USING.md">User guide</a>
 </p>
 
 <p align="center">
-  <a href="#your-first-workout">First workout</a> ·
-  <a href="#what-you-can-do">Features</a> ·
-  <a href="docs/RECOVERY.md">Recovery</a> ·
-  <a href="docs/FAQ.md">FAQ</a>
+  <a href="ENGINEERING.md">Engineering case study</a> ·
+  <a href="examples/README.md">JavaScript examples</a> ·
+  <a href="ENGINEERING.md#what-the-tests-established">Test results</a>
 </p>
-
 
 ## From one workout to the next
 
@@ -30,7 +29,19 @@ When you repeat an exercise, **Use set** fills in the weight and reps from your 
 
 The strength chart shows a **5 lb increase** in the heaviest set across the last two workouts. These examples use fictional training records.
 
-**[Explore the screenshots](docs/GALLERY.md)** · **[Compare light and dark modes](docs/GALLERY.md#train)** · **[See the desktop layout](docs/GALLERY.md#desktop)**
+[First workout](#your-first-workout) · [Features](#what-you-can-do) · [Dark mode](docs/GALLERY.md#train) · [Desktop layout](docs/GALLERY.md#desktop) · [Recovery](docs/RECOVERY.md)
+
+## How LiftAgain works
+
+A lifter can start entering the next set while the last one saves. The app confirms the save only after the local write succeeds. If two tabs edit the same journal, a revision check prevents the older copy from overwriting newer work.
+
+| Explore the project | What you can check |
+| --- | --- |
+| [Architecture and trade-offs](ENGINEERING.md#from-a-set-to-a-strength-chart) | Follow a set from the JavaScript form through an IndexedDB transaction to the strength chart. |
+| [Run five tests](examples/README.md) | Reproduce the demo’s 1,880 lb total and find the heaviest set with Node.js. No dependencies required. |
+| [Browser testing](ENGINEERING.md#what-the-tests-established) | Review a three-hour run with 180 synthetic workouts, 19 matching checkpoints and a separate WebKit recovery issue. |
+
+The examples run independently. The full application source is private.
 
 ## Your first workout
 
@@ -97,4 +108,6 @@ If records are missing, keep the original tab and browser data intact. **[Follow
 
 [Release notes](CHANGELOG.md) · [Roadmap](ROADMAP.md) · [Device testing](docs/COMPATIBILITY.md)
 
-Maintained by **[@romeroian909](https://github.com/romeroian909)**. This repository contains the public product guide. The application source is private.
+**GitHub contact** · [@romeroian909](https://github.com/romeroian909) maintains LiftAgain. To suggest a correction to the guide or examples, [open a pull request](https://github.com/romeroian909/LiftAgain/compare) and mention @romeroian909. Pull requests are public. Use fictional data and keep private reports, screenshots of personal records and backups out of GitHub. [Read the reporting guidance](SECURITY.md).
+
+**Ownership** · © 2026 LiftAgain. All rights reserved. This repository publishes the product guide and standalone examples. The application source remains private. No open-source license is granted here.
